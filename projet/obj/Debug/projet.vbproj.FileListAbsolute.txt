@@ -1,0 +1,11 @@
+c:\users\administrator\documents\visual studio 2015\Projects\projet\projet\bin\Debug\projet.exe.config
+c:\users\administrator\documents\visual studio 2015\Projects\projet\projet\bin\Debug\projet.exe
+c:\users\administrator\documents\visual studio 2015\Projects\projet\projet\bin\Debug\projet.pdb
+c:\users\administrator\documents\visual studio 2015\Projects\projet\projet\bin\Debug\projet.xml
+c:\users\administrator\documents\visual studio 2015\Projects\projet\projet\obj\Debug\projet.vbprojResolveAssemblyReference.cache
+c:\users\administrator\documents\visual studio 2015\Projects\projet\projet\obj\Debug\projet.Form1.resources
+c:\users\administrator\documents\visual studio 2015\Projects\projet\projet\obj\Debug\projet.Resources.resources
+c:\users\administrator\documents\visual studio 2015\Projects\projet\projet\obj\Debug\projet.vbproj.GenerateResource.Cache
+c:\users\administrator\documents\visual studio 2015\Projects\projet\projet\obj\Debug\projet.exe
+c:\users\administrator\documents\visual studio 2015\Projects\projet\projet\obj\Debug\projet.xml
+c:\users\administrator\documents\visual studio 2015\Projects\projet\projet\obj\Debug\projet.pdb
